@@ -1,0 +1,17 @@
+{
+  "name": "Ajedrez — шахи офлайн",
+  "short_name": "Ajedrez",
+  "lang": "uk",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f8f5",
+  "theme_color": "#38664c",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
